@@ -362,3 +362,19 @@ msgstr "Cancelar"
 msgctxt "wizard_button:sale_pos.add_product,start,scan_:"
 msgid "Scan"
 msgstr "Escanear"
+
+msgctxt "field:sale.shop,address:"
+msgid "Address"
+msgstr "Dirección"
+
+msgctxt "model:sale_pos.add_product_form,string:"
+msgid "Sale Pos Add Product Form"
+msgstr "Formulario para añadir un producto al TPV"
+
+msgctxt "model:sale_pos.choose_product_form,string:"
+msgid "Sale Pos Choose Product Form"
+msgstr "Formulario de selección de productos del TPV"
+
+msgctxt "view:sale.line:"
+msgid "%"
+msgstr "%"
